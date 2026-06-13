@@ -1,0 +1,18 @@
+Top 5 Features Driving PM2.5 Spikes
+==================================================
+
+1. rolling_pm25_3d (Mean |SHAP|: 2.4456)
+   3-day average PM2.5 captures short-term pollution trends.
+
+2. pm25_diff_3d (Mean |SHAP|: 1.2317)
+   This feature contributes to PM2.5 spike prediction.
+
+3. lag_pm25_3d (Mean |SHAP|: 1.2198)
+   PM2.5 from 3 days ago contributes to the persistence pattern.
+
+4. pm25_diff_1d (Mean |SHAP|: 1.1364)
+   Day-over-day PM2.5 change indicates trending direction.
+
+5. lag_pm25_1d (Mean |SHAP|: 0.8317)
+   Yesterday's PM2.5 is the strongest predictor — spikes tend to persist.
+
