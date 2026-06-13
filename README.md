@@ -35,6 +35,19 @@ The generated artifacts in `results/` provide direct evidence of the analysis an
 * `results/shap_top15.png`, `results/shap_summary.png`, `results/shap_dependence_wind_stagnation.png`, and `results/shap_dependence_festival_flag.png` prove that lagged PM2.5, wind stagnation, and festival flags are the strongest predictors of spikes.
 * `results/aod_comparison.png`, `results/aod_bar_chart.png`, and `results/aod_impact.csv` prove that satellite AOD adds predictive value beyond ground-level weather and traffic proxy features.
 
+#### Embedded key figures
+
+![PM2.5 distribution](results/eda_pm25_distribution.png)
+![PM2.5 timeseries](results/eda_pm25_timeseries.png)
+
+![Weather correlation](results/eda_weather_correlation.png)
+
+![Feature importance](results/feature_importance_bar.png)
+
+![Model comparison](results/model_comparison_f1.png)
+
+![SHAP summary](results/shap_summary.png)
+
 ### SHAP Explainability
 *(Run `src/shap_analysis.py` to populate findings. Key drivers typically include lagged PM2.5, wind stagnation, and festival proximity.)*
 * The top drivers of PM2.5 spikes are visualized in `results/shap_top15.png`.
